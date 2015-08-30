@@ -2,7 +2,8 @@ Welcome to the mapper with course setting wiki!
 
 This is a fork of Openorieneering Mapper (github.com/OpenOrienteering/mapper) v.0.56 with integrated course setting feature. This feature is based on use of original symbol "Simple Course Setting" (799).  
 
-To set course(s):  
+**To set course(s):**  
+
 1) open empty map template "Course Setting" (currently prepared for scale 10000);  
 2) use your map as a template;  
 3) draw a course, using symbol 799;  
@@ -12,7 +13,8 @@ To set course(s):
 7) edit controls, using button "Edit":  
 - name a course;  
 - assign codes to controls;  
-- drag-and-drop control description icons to corresponding fields;  
+- drag-and-drop control description icons to corresponding fields;
+
 8) use pink buttons to place control numbers and codes;  
 9) move any number to appropriate position on map;  
 10) place symbol "Control descriptions" on the map and press pink button for control descriptions (use this on empty area to prepare a sheet with descriptions, if you wish);  

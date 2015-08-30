@@ -13,7 +13,8 @@ This is a fork of Openorieneering Mapper (github.com/OpenOrienteering/mapper) v.
 7) edit controls, using button "Edit":  
 - name a course;  
 - assign codes to controls;  
-- drag-and-drop control description icons to corresponding fields;
+- drag-and-drop control description icons to corresponding fields;  
+- enter distance from last control to finish or leave it empty;
 
 8) use pink buttons to place control numbers and codes;  
 9) move any number to appropriate position on map;  
